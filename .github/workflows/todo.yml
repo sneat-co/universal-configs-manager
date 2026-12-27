@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Run tdg-github-action
-        uses: ribtoks/tdg-github-action@master
+        uses: ribtoks/tdg-github-action@2e71a53c3aae01ab7196b87f3575739462cb507d
         with:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
